@@ -7,10 +7,10 @@ https://blogs.msdn.microsoft.com/david/2017/07/20/setting_up_raspian_and_dotnet_
 
 
 ## Device.FaceDetection.Console
-Uses the OpenCv framework for face detection through the [OpenCvSharp](https://github.com/shimat/opencvsharp) nuget package.
-When faces are detected, the Azure Face API (part of Cognitive Services) is called to determine face attributes.
+Uses the OpenCv framework for face detection through the [OpenCvSharp](https://github.com/shimat/opencvsharp) .NET wrapper, which is installed as a Nuget package.
+When faces are detected, the Azure Face API service is called to determine face attributes.
 
 ### To get started
 1) Clone the repository
 2) Log in to the Azure Portal and create a Face API service.
-3) After the service has been created, go to Resource Management / Keys and copy-paste Key 1 (or Key 2) to the SubscriptionKey in Program.cs
+3) After the service has been created, go to **Resource Management** / **Keys** and copy-paste **Key 1** (or Key 2) to the **SubscriptionKey **in **Program.cs**
