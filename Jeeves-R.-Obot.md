@@ -13,4 +13,4 @@ When faces are detected, the Azure Face API service is called to determine face 
 ### To get started
 1) Clone the repository
 2) Log in to the Azure Portal and create a Face API service.
-3) After the service has been created, go to **Resource Management** / **Keys** and copy-paste **Key 1** (or Key 2) to the **SubscriptionKey **in **Program.cs**
+3) After the service has been created, go to its **Resource Management** / **Keys** section and copy-paste **Key 1** (or Key 2) to the **SubscriptionKey **in **Program.cs**
